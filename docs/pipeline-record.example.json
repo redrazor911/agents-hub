@@ -1,0 +1,57 @@
+{
+  "order": {
+    "id": "",
+    "revision": "",
+    "base_sha": "",
+    "author": "",
+    "scenario_approval_ref": ""
+  },
+  "order_review": {
+    "order_id": "",
+    "revision": "",
+    "base_sha": "",
+    "reviewer": "",
+    "independent": false,
+    "result": "",
+    "ref": ""
+  },
+  "accounting_open": {
+    "order_id": "",
+    "revision": "",
+    "base_sha": "",
+    "coordinator": "",
+    "points": {
+      "cycle_header": "",
+      "order_card": "",
+      "next_step": "",
+      "order_registry": "",
+      "report_index": "",
+      "findings": "",
+      "journal": "",
+      "canon": ""
+    }
+  },
+  "candidate": { "sha": "", "pr": "", "developer": "" },
+  "tests": { "order_id": "", "revision": "", "sha": "", "result": "", "ref": "" },
+  "code_review": { "order_id": "", "revision": "", "sha": "", "reviewer": "", "independent": false, "result": "", "ref": "" },
+  "deployment": { "order_id": "", "revision": "", "sha": "", "deployment_id": "", "owner": "", "ref": "" },
+  "fornex": { "order_id": "", "revision": "", "sha": "", "deployment_id": "", "tester": "", "result": "", "ref": "", "observed_version_ref": "" },
+  "acceptance": { "order_id": "", "revision": "", "sha": "", "deployment_id": "", "result": "", "ref": "" },
+  "accounting_close": {
+    "order_id": "",
+    "revision": "",
+    "sha": "",
+    "deployment_id": "",
+    "coordinator": "",
+    "points": {
+      "cycle_header": "",
+      "order_card": "",
+      "next_step": "",
+      "order_registry": "",
+      "report_index": "",
+      "findings": "",
+      "journal": "",
+      "canon": ""
+    }
+  }
+}

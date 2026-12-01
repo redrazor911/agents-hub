@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цикл while · Кабинет методиста</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./draft.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">Кабинет методиста</div>
+  </header>
+  <main class="wrap">
+    <header class="topic">
+      <h1>Цикл while</h1>
+      <p>Тестовая тема. Черновик хранится в этом браузере.</p>
+    </header>
+    <div class="workspace">
+      <form class="panel" id="editor">
+        <label for="theory">Текст теории</label>
+        <textarea id="theory" rows="11" spellcheck="true">Цикл while повторяет действия по условию.
+
+Перед каждой итерацией программа проверяет условие. Внутри цикла можно менять переменные, от которых оно зависит.</textarea>
+        <button type="submit" id="save" disabled>Сохранить черновик</button>
+        <p class="state" id="save-state" role="status"></p>
+      </form>
+      <section class="panel" aria-labelledby="preview-heading">
+        <h2 id="preview-heading">Предпросмотр черновика</h2>
+        <p id="preview-empty" class="hint">Сохрани черновик, чтобы увидеть текст здесь.</p>
+        <p id="preview-text" class="preview-text" hidden></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

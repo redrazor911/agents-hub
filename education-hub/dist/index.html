@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный хаб. Демонстрация урока школьной математики.">
+  <title>Учебный хаб</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="#catalog" class="brand"><span class="mark" aria-hidden="true">✳</span> Учебный хаб</a>
+    <label class="school">Организация <select id="school"></select></label>
+  </header>
+  <div class="layout">
+    <aside>
+      <nav aria-label="Разделы">
+        <a href="#catalog">Предметы</a>
+        <a href="#methodist">Методист</a>
+        <a href="#teacher">Преподаватель</a>
+        <a href="#student">Ученик</a>
+      </nav>
+      <p class="demo">Демонстрация<br>Вымышленные школы</p>
+    </aside>
+    <main id="page"></main>
+  </div>
+  <div id="notice" class="notice" role="status"></div>
+</body>
+</html>
